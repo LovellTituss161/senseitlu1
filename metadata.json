@@ -1,0 +1,12 @@
+{
+  "name": "senseiTLU",
+  "description": "",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": [],
+  "z7": [],
+  "Yp": []
+}
