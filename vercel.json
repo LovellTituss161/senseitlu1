@@ -72,7 +72,7 @@
       ]
     },
     {
-      "source": "/data/(.*\\.json)",
+      "source": "/data/(.*)\\.json",
       "headers": [
         {
           "key": "Cache-Control",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "source": "/(.*\\.glb)",
+      "source": "/(.*)\\.glb",
       "has": [
         {
           "type": "query",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "source": "/(.*\\.glb)",
+      "source": "/(.*)\\.glb",
       "missing": [
         {
           "type": "query",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "source": "/(.*\\.(png|jpg|jpeg|webp|avif|svg|ico))",
+      "source": "/(.*)\\.(png|jpg|jpeg|webp|avif|svg|ico)",
       "has": [
         {
           "type": "query",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "source": "/(.*\\.(png|jpg|jpeg|webp|avif|svg|ico))",
+      "source": "/(.*)\\.(png|jpg|jpeg|webp|avif|svg|ico)",
       "missing": [
         {
           "type": "query",
